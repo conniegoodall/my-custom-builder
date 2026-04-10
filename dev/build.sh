@@ -8,7 +8,7 @@
 export APP_NAME="Void"
 export BINARY_NAME="codium"
 export CI_BUILD="no"
-export GH_REPO_PATH="voideditor/void"
+export GH_REPO_PATH="conniegoodall/my-custom-void"
 export ORG_NAME="voideditor"
 export SHOULD_BUILD="yes"
 export SKIP_ASSETS="yes"
