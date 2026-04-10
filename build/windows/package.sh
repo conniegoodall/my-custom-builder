@@ -6,6 +6,7 @@ set -ex
 if [[ "${CI_BUILD}" == "no" ]]; then
   exit 1
 fi
+export NODE_OPTIONS="--max-old-space-size=8192"
 
 tar -xzf ./vscode.tar.gz
 
